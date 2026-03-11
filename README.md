@@ -42,18 +42,23 @@ python test_environment.py    # should print "Environment OK"
 ## project Structure
 
 aispire-foundations/
-├── README.md             — Project overview and setup instructions
-├── CHANGELOG.md          — Record of notable changes
-├── AGENTS.md             — AI contribution policy
-├── requirements.txt      — Python dependencies
-├── setup.sh              — Automated environment setup script
-├── test_environment.py   — Environment validation
-├── .gitignore            — Files excluded from version control
-├── src/                  — Production source code (importable modules)
-├── notebooks/            — Exploratory analysis notebooks
-├── data/                 — Data directory (contents not committed to Git)
-│   └── raw/              — Original unmodified data files
-└── tests/                — Automated tests
+├── AGENTS.md
+├── AGENTS.md.template
+├── CHANGELOG.md
+├── __pycache__
+│   └── test_environment.cpython-311-pytest-9.0.2.pyc
+├── README.md
+├── README-template.md
+├── requirements.txt
+├── setup.sh
+├── setup.sh.template
+├── test_environment.py
+└── tests
+    ├── test_environment_runs.py
+    ├── test_gitignore_has_venv.py
+    ├── test_integration_structure.py
+    ├── test_lab_structure.py
+    └── test_requirements_txt.py
  --- 
  
 ## Contributing
